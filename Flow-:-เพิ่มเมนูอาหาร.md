@@ -4,5 +4,5 @@
 # 2. กดปุ่มเพิ่ม
 ![](https://github.com/Aalums/SOA2019_Group1/blob/master/SOA/addMenu2.jpg)
 
-# 3.กรอกข้อมูล และ กดปุ่มยืนยัง
+# 3. กรอกข้อมูล และ กดปุ่มยืนยัน
 ![](https://github.com/Aalums/SOA2019_Group1/blob/master/SOA/addMenu3.jpg)
