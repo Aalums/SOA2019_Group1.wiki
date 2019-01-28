@@ -1,0 +1,8 @@
+# 1. กดเมนูจัดการเมนูอาหาร
+![](https://github.com/Aalums/SOA2019_Group1/blob/master/SOA/handleMenu.jpg)
+
+# 2. กดปุ่มเพิ่ม
+![](https://github.com/Aalums/SOA2019_Group1/blob/master/SOA/addMenu2.jpg)
+
+# 3.กรอกข้อมูล และ กดปุ่มยืนยัง
+![](https://github.com/Aalums/SOA2019_Group1/blob/master/SOA/addMenu3.jpg)
