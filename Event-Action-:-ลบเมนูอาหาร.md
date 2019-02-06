@@ -1,0 +1,1 @@
+![](https://github.com/Aalums/SOA2019_Group1/blob/master/SOA/EventsActions_deleteMenu.PNG)
