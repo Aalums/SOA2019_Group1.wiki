@@ -1,6 +1,3 @@
-# Events/Action
-![](https://github.com/Aalums/SOA2019_Group1/blob/master/SOA/EventsActions_deleteMenu.jpg)
-
 # 1. กดเมนูจัดการเมนูอาหาร
 ![](https://github.com/Aalums/SOA2019_Group1/blob/master/SOA/handleMenu.jpg)
 
