@@ -32,7 +32,7 @@
 
 | Event | Endpoint | Service |
 | --- | --- | --- |
-| --- | --- | --- |
+| - | - | - |
 
 ***
 
@@ -40,5 +40,5 @@
 
 | Event | Endpoint | Service |
 | --- | --- | --- |
-| บันทึกข้อมูล | POST/Member/:I’d/Menu | Manage Menu |
+| บันทึกข้อมูล | POST/Member/:id/Menu | Manage Menu |
 | ดึงข้อมูลเมนูอาหาร | GET/Member/:id/Menu | Menu |
