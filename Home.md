@@ -20,3 +20,4 @@
    * [ลบเมนูอาหาร](https://github.com/Aalums/SOA2019_Group1/wiki/Event-Action-:-ลบเมนูอาหาร)
 
 4. [Services](https://github.com/Aalums/SOA2019_Group1/wiki/Services)
+   * [Endpointของแต่ละService](https://github.com/Aalums/SOA2019_Group1/wiki/Endpoint-ของแต่ละ-Service)
