@@ -6,7 +6,7 @@
 |  | GET/Member/:id/Profile | - |
 | Menu | GET/Category | - |
 |  | GET/Category/:name/Menu | - |
-|  | GET/Menu?search=:name | - |
+|  | GET/Menu/search/:name | - |
 |  | GET/Menu/:id/MenuDetail | - |
 |  | GET/Member/:id/Menu | - |
 | Manage | POST/Member/:id/Menu | - |
