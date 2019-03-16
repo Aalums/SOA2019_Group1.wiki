@@ -19,6 +19,6 @@
 
 | Event | Endpoint | Service | Request | Response (Success) | Response (Fail) |
 | --- | --- | --- | --- | --- | --- |
-| ดึงข้อมูลจากการค้นหา | GET/Menu?search=:name | Menu | GET/Menu?search=ข้าวผัด | รายชื่อเมนูอาหารที่เกี่ยวกับข้าวผัด | แสดงข้อความ ไม่พบเมนูที่ค้นหา |
+| ดึงข้อมูลจากการค้นหา | GET/Menu/search/name | Menu | GET/Menu/search/ข้าวผัด | รายชื่อเมนูอาหารที่เกี่ยวกับข้าวผัด | แสดงข้อความ ไม่พบเมนูที่ค้นหา |
 
 ***
