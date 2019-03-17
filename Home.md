@@ -21,3 +21,5 @@
 
 4. [Services](https://github.com/Aalums/SOA2019_Group1/wiki/Services)
    * [Endpointของแต่ละService](https://github.com/Aalums/SOA2019_Group1/wiki/Endpoint-ของแต่ละ-Service)
+
+5. [Sequence Diagram](https://github.com/Aalums/SOA2019_Group1/wiki/UML-Sequence)
