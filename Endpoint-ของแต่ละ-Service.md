@@ -2,13 +2,13 @@
 
 | Service | Endpoint | Status |
 | --- | --- | :---: |
-| Member | POST/Member | - |
-|  | GET/Member/:id/Profile | - |
+| Member | POST/Register | - |
+|  | GET/Member/:memberId | - |
 | Menu | GET/Category | - |
-|  | GET/Category/:name/Menu | - |
-|  | GET/Menu/search/:name | - |
-|  | GET/Menu/:id/MenuDetail | - |
-|  | GET/Member/:id/Menu | - |
-| Manage | POST/Member/:id/Menu | - |
-|  | PUT/Menu/:id/MenuDetail | - |
-|  | Delete/Menu/:id | - |
+|  | GET/Category/:type/Menu | - |
+|  | GET/Menu/search/:menuName | - |
+|  | GET/Menu/:menuId/MenuDetail | - |
+|  | GET/Member/:memberId/Menu | - |
+| Manage | POST/Member/:memberId/Menu/New | - |
+|  | PUT/Menu/:menuId/MenuDetail/Update | - |
+|  | Delete/DeleteMenu | - |
