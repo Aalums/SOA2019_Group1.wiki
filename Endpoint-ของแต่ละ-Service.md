@@ -6,9 +6,7 @@
 |  | GET/Member/:memberId | - |
 | Menu | GET/Category | - |
 |  | GET/Category/:type/Menu | - |
-|  | GET/Menu/search/:menuName | - |
 |  | GET/Menu/:menuId/MenuDetail | - |
 |  | GET/Member/:memberId/Menu | - |
 | Manage | POST/Member/:memberId/Menu/New | - |
 |  | PUT/Menu/:menuId/MenuDetail/Update | - |
-|  | Delete/DeleteMenu | - |
